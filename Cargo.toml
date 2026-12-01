@@ -8,7 +8,7 @@ keywords = ["git", "graph"]
 license = "MIT"
 readme = "README.md"
 edition = "2021"
-rust-version = "1.83.0"
+rust-version = "1.88.0"
 
 [profile.release]
 opt-level = 3

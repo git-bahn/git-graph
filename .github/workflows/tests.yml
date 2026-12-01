@@ -19,6 +19,9 @@ jobs:
       - name: Install stable toolchain
         uses: dtolnay/rust-toolchain@stable
 
+      - name: Check that Cargo.lock is up to date
+        run: cargo check --locked --all
+
       - name: Run cargo test
         uses: actions-rs/cargo@v1
         with:
