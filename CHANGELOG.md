@@ -8,6 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased]
 
+### Fixed
+
+- Inconsistent version number in Cargo.toml and Cargo.lock
+  (and add a CI check to prevent this happening again)
+
 
 ## [0.9.0] - 2026-12-01
 
