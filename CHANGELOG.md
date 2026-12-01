@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - `--rotate` now also applies to `--svg` output.
+- `-n` will no longer count invisible commits in some cases.
 
 
 ## [0.8.3] - 2026-10-29
