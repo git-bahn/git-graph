@@ -6,16 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
-## [unreleased] - Next Date
+## [unreleased]
+
+
+## [0.9.0] - 2026-12-01
 
 ### Added
 
-- The `auto` color mode respects the `NO_COLOR` environment variable (see https://no-color.org/).
-- `--svg` uses `--format` for the commit text when it is given. Multi-line formats are joined into one line.
+- The `auto` color mode respects the `NO_COLOR` environment variable
+  (see https://no-color.org/).
+- `--svg` uses `--format` for the commit text when it is given. Multi-line
+  formats are joined into one line.
 
 ### Changed
 
-- Renamed CLI option `--reverse` to `--rotate` (`-r`). `--reverse` remains available as a hidden alias.
+- Renamed CLI option `--reverse` to `--rotate` (`-r`). `--reverse` remains
+  available as a hidden alias.
 
 ### Fixed
 
