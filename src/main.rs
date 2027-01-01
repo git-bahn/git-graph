@@ -369,13 +369,13 @@ fn match_model_subcommand(ses: &mut Session, matches: &ArgMatches) -> Result<boo
             None => {
                 let curr_model = get_model_name(repository, REPO_CONFIG_FILE)?;
                 match curr_model {
-                    None => print!("No branching model set"),
-                    Some(model) => print!("{}", model),
+                    None => println!("No branching model set"),
+                    Some(model) => println!("{}", model),
                 }
             }
             Some(model) => {
                 set_model(repository, model, REPO_CONFIG_FILE, &ses.models_dir)?;
-                eprint!("Branching model set to '{}'", model);
+                eprintln!("Branching model set to '{}'", model);
             }
         };
         return Ok(true);
